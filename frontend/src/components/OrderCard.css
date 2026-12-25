@@ -1,0 +1,40 @@
+.order-card {
+    display: grid;
+    grid-template-columns: 75% 22%;
+    gap: 16px;
+    border: 2px solid #ca6060;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.order-card.editable {
+    cursor: pointer;
+}
+
+.order-details {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 6px;
+    border: 1px solid #020101;
+    padding: 8px;
+}
+
+.order-details p {
+    margin: 0;
+}
+
+.order-delivery {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid #461414;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+.order-delivery p {
+    margin: 6px 0 0;
+}

@@ -1,0 +1,44 @@
+.back-btn {
+    margin-bottom: 16px;
+}
+
+.entity-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    max-width: 500px;
+    padding-top: 0;
+}
+
+.entity-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.image-upload-block {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.image-upload-block img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border: 2px solid #461414;
+    border-radius: 4px;
+}
+
+.image-upload-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}

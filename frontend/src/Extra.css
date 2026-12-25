@@ -1,0 +1,157 @@
+.page {
+    padding: 16px;
+}
+
+.header-user,
+.toolbar-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.product-card {
+    margin-bottom: 12px;
+}
+
+.editable {
+    cursor: pointer;
+}
+
+.order-card {
+    display: grid;
+    grid-template-columns: 75% 22%;
+    gap: 16px;
+    border: 2px solid #ca6060;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.order-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border: 1px solid #020101;
+    padding: 8px;
+}
+
+.order-details p {
+    margin: 0;
+}
+
+.order-delivery {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid #461414;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+.entity-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    max-width: 480px;
+    padding-top: 12px;
+}
+
+.entity-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.img-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.img-row img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border: 2px solid #461414;
+    border-radius: 4px;
+}
+
+.notice-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.notice-dialog {
+    background: #fff;
+    border: 2px solid #461414;
+    border-radius: 8px;
+    padding: 16px;
+    width: 380px;
+    max-width: 90%;
+}
+
+.notice-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.notice-header h3 {
+    margin: 0;
+}
+
+.notice-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.notice-error {
+    background: #8f2525;
+}
+
+.notice-warning {
+    background: #ca6060;
+}
+
+.notice-info {
+    background: #2E8B57;
+}
+
+.notice-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.btn-danger {
+    background: #8f2525;
+    color: #fff;
+    border: 1px solid #461414;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+}

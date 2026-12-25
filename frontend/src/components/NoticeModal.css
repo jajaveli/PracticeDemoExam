@@ -1,0 +1,72 @@
+.notice-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.notice-dialog {
+    background-color: #ffffff;
+    border: 2px solid #461414;
+    border-radius: 8px;
+    padding: 16px;
+    width: 400px;
+    max-width: 90%;
+}
+
+.notice-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.notice-header h3 {
+    margin: 0;
+}
+
+.notice-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    color: #ffffff;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.notice-icon-error {
+    background-color: #8f2525;
+}
+
+.notice-icon-warning {
+    background-color: #ca6060;
+}
+
+.notice-icon-info {
+    background-color: #2E8B57;
+}
+
+.notice-message {
+    margin: 0 0 16px;
+}
+
+.notice-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.btn-danger {
+    background-color: #8f2525;
+    color: #ffffff;
+    border: 1px solid #461414;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
